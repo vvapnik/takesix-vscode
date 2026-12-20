@@ -94,8 +94,8 @@
     "test:vscode": "npm run build && node test/integration/run.mjs"
   },
   "devDependencies": {
-    "@takesix/core": "^1.2.0",
-    "@takesix/react": "^1.4.0",
+    "@takesix/core": "^1.4.0",
+    "@takesix/react": "^1.8.0",
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

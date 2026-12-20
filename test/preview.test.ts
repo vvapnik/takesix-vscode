@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { keepView, parsePreview, themeFromBody } from '../src/webview/preview'
 
 const example = JSON.stringify({
-  takesix: '1.2',
+  takesix: '1.3',
   title: 'Shop',
   blocks: [
     { id: 'api', at: 'A1:B2', title: 'API', children: [{ id: 'auth', at: 'A1:B1', title: 'Auth' }] },

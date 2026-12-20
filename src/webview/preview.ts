@@ -4,7 +4,7 @@ export type Parsed = { ok: true; document: TakeSixDocument } | { ok: false; mess
 
 /** The text of the editor as a diagram, or a message that says what to fix. */
 export function parsePreview(text: string): Parsed {
-  if (!text.trim()) return { ok: false, message: 'The file is empty. A diagram starts with { "takesix": "1.2", "title": "…", "blocks": [ … ] }.' }
+  if (!text.trim()) return { ok: false, message: 'The file is empty. A diagram starts with { "takesix": "1.3", "title": "…", "blocks": [ … ] }.' }
   const result = parseDocument(text)
   if (result.ok) return { ok: true, document: result.document }
   const errors = result.issues.filter(i => i.severity === 'error')
